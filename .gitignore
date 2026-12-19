@@ -1,0 +1,16 @@
+# Keep local source files, drafts and exports out of the workshop repository.
+/inputs/
+/outputs/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.srt
+*.vtt
+*.env
+.env.*
+.DS_Store
+__pycache__/
