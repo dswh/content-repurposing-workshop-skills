@@ -1,0 +1,60 @@
+{
+  "brand": "Rex  /  Class example",
+  "colors": [
+    "#F5F3EF",
+    "#191D2B",
+    "#243FBB",
+    "#D9D8DB"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "hero.jpg",
+      "crop": [
+        85,
+        272,
+        500,
+        243
+      ],
+      "headline": "Send a reminder?",
+      "caption": "Read the customer’s note.\nWhat is stopping payment?",
+      "seconds": 3.6
+    },
+    {
+      "file": "hero.jpg",
+      "crop": [
+        85,
+        504,
+        504,
+        121
+      ],
+      "headline": "Check the record.",
+      "caption": "An approved order could\nbelong to another job.",
+      "seconds": 3.6
+    },
+    {
+      "file": "hero.jpg",
+      "crop": [
+        617,
+        238,
+        546,
+        299
+      ],
+      "headline": "Ask internally.",
+      "caption": "Verify the match before\ngiving out the number.",
+      "seconds": 3.6
+    },
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        617,
+        238,
+        546,
+        299
+      ],
+      "headline": "Switch to Verified.",
+      "caption": "Compare the recipient.\nWho gets the reply now?",
+      "seconds": 3.6
+    }
+  ]
+}

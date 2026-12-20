@@ -4,7 +4,7 @@
 - **With the workshop renderer**, use Python 3.11, Pillow and FFmpeg. From the repository root, render the sample with this command.
 
 ```sh
-python3 tools/render.py products/pantry-picnic/story.json
+python3 tools/render.py products/elyra/story.json
 ```
 
 - For a new project, inspect the sample story and renderer for supported inputs. Copy the story, replace the text and assets, choose a fresh destination and run the command with your copy.

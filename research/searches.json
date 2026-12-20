@@ -1,123 +1,72 @@
 [
   {
-    "key": "notes0",
+    "key": "elyra0",
     "endpoint": "twitter/search/tweets",
     "params": {
-      "query": "\"meeting notes\" filter:videos -filter:replies -filter:retweets lang:en",
-      "sort": "top"
-    },
-    "reviewed": 5,
-    "credits": 1
-  },
-  {
-    "key": "notes1",
-    "endpoint": "linkedin/search/posts",
-    "params": {
-      "query": "meeting notes",
-      "sort_by": "relevance",
-      "date_posted": "past_month"
-    },
-    "reviewed": 10,
-    "credits": 5
-  },
-  {
-    "key": "invoice0",
-    "endpoint": "twitter/search/tweets",
-    "params": {
-      "query": "(\"upfront\" OR \"deposit\") (freelance OR freelancer OR clients) min_faves:50 -filter:retweets -filter:replies lang:en",
+      "query": "\"restaurant\" \"missed calls\" reservations -filter:replies lang:en",
       "sort": "top"
     },
     "reviewed": 10,
     "credits": 1
   },
   {
-    "key": "invoice1",
+    "key": "elyra1",
     "endpoint": "linkedin/search/posts",
     "params": {
-      "query": "upfront payment freelancers",
+      "query": "missed calls restaurant reservations",
       "sort_by": "relevance"
     },
     "reviewed": 10,
     "credits": 5
   },
   {
-    "key": "rice0",
+    "key": "pango0",
     "endpoint": "twitter/search/tweets",
     "params": {
-      "query": "\"leftover rice\" filter:videos min_faves:100 -filter:retweets lang:en",
+      "query": "\"where is my order\" ecommerce -filter:replies lang:en",
       "sort": "top"
     },
-    "reviewed": 8,
+    "reviewed": 12,
     "credits": 1
   },
   {
-    "key": "rice1",
+    "key": "pango1",
     "endpoint": "linkedin/search/posts",
     "params": {
-      "query": "food waste leftovers",
+      "query": "where is my order ecommerce",
       "sort_by": "relevance"
     },
     "reviewed": 10,
     "credits": 5
   },
   {
-    "key": "follow0",
+    "key": "rex0",
     "endpoint": "twitter/search/tweets",
     "params": {
-      "query": "(\"meeting notes\" OR \"meeting summaries\") (\"action items\" OR \"follow-up\" OR \"follow-ups\") filter:videos min_faves:30 lang:en",
+      "query": "\"invoices\" \"late payments\" -filter:replies lang:en",
       "sort": "top"
     },
-    "reviewed": 6,
+    "reviewed": 20,
     "credits": 1
   },
   {
-    "key": "follow1",
+    "key": "rex1",
     "endpoint": "linkedin/search/posts",
     "params": {
-      "query": "meeting action items",
+      "query": "overdue invoices payment reminders",
       "sort_by": "relevance"
     },
     "reviewed": 10,
     "credits": 5
   },
   {
-    "key": "deposit0",
-    "endpoint": "twitter/search/tweets",
+    "key": "order0",
+    "endpoint": "linkedin/search/posts",
     "params": {
-      "query": "\"50% upfront\" client -filter:replies -filter:retweets lang:en",
-      "sort": "top"
-    },
-    "reviewed": 16,
-    "credits": 1
-  },
-  {
-    "key": "recipe0",
-    "endpoint": "twitter/search/tweets",
-    "params": {
-      "query": "\"fried rice\" recipe filter:videos -filter:replies min_faves:300 lang:en",
-      "sort": "top"
+      "query": "WISMO",
+      "sort_by": "relevance"
     },
     "reviewed": 10,
-    "credits": 1
-  },
-  {
-    "key": "cash0",
-    "endpoint": "twitter/search/tweets",
-    "params": {
-      "query": "\"freelancers\" \"upfront\" -filter:replies lang:en",
-      "sort": "top"
-    },
-    "reviewed": 6,
-    "credits": 1
-  },
-  {
-    "key": "cook0",
-    "endpoint": "twitter/search/tweets",
-    "params": {
-      "query": "\"tomato rice\" filter:videos -filter:replies lang:en",
-      "sort": "top"
-    },
-    "reviewed": 15,
-    "credits": 1
+    "credits": 5
   }
 ]

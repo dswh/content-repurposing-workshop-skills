@@ -1,0 +1,60 @@
+{
+  "brand": "Elyra  /  Class example",
+  "colors": [
+    "#FEF7EE",
+    "#142823",
+    "#94452C",
+    "#E9D7C2"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "hero.jpg",
+      "crop": [
+        48,
+        145,
+        482,
+        283
+      ],
+      "headline": "Someone calls\nduring dinner.",
+      "caption": "They want a table for four.\nWhat should the host say?",
+      "seconds": 3.6
+    },
+    {
+      "file": "hero.jpg",
+      "crop": [
+        597,
+        324,
+        544,
+        216
+      ],
+      "headline": "Eight seats free.",
+      "caption": "One table fits the group.\nAsk when they want to come.",
+      "seconds": 3.6
+    },
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        594,
+        258,
+        569,
+        220
+      ],
+      "headline": "Now four are free.",
+      "caption": "The only options are\ntwo separate tables.",
+      "seconds": 3.6
+    },
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        43,
+        396,
+        489,
+        186
+      ],
+      "headline": "Read the new reply.",
+      "caption": "Would the caller know\nthey have no booking yet?",
+      "seconds": 3.6
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f7fc">
+  <title>Where is my order? | A Pango teaching example</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="../../index.html"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>All examples</a>
+  <span>Independent Pango teaching example</span>
+</header>
+<main id="try">
+  <h1>Where is my order<span>?</span></h1>
+  <p class="intro">Change the tracking update and see what your store can tell the customer.</p>
+  <div class="switch" role="group" aria-label="Tracking update">
+    <button id="moving" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 6h11v11H8m-4 0H3M14 9h4l4 5v3h-2m-4 0h-2M1 10h7m-6 3h4"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Moving normally</button>
+    <button id="stuck" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 9v4m0 3v.1M10.3 4a2 2 0 0 1 3.4 0l8.5 14a2 2 0 0 1-1.7 3h-17a2 2 0 0 1-1.7-3Z"/></svg>Tracking stuck</button>
+  </div>
+  <div class="workspace">
+    <section class="track">
+      <div class="land" aria-hidden="true">
+        <svg class="scene" viewBox="0 0 540 250" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <g id="tree"><path d="M0 0v-16" stroke="#364d49" stroke-width="3"/><path d="M0-40-12-9H12Z" fill="#187359"/><path d="M0-40v31h12Z" fill="#0d5b51"/></g>
+            <g id="cloud" fill="#fff"><path d="M0 0a14 14 0 0 1 17-12 21 21 0 0 1 40 2Q72-15 76 0Z"/></g>
+          </defs>
+          <path fill="#c9eafc" d="M0 0h540v250H0Z"/>
+          <circle cx="424" cy="55" r="32" fill="#ffdc78"/>
+          <use href="#cloud" transform="translate(40 45) scale(.7)"/><use href="#cloud" transform="translate(439 65) scale(.8)"/>
+          <path fill="#99c6d7" d="M0 128 58 87 81 102 167 34 280 116 363 84 391 97 490 40 540 72V250H0Z"/>
+          <path fill="#fff" d="m132 62 35-28 43 31-28-8-10 7-13-8ZM463 56l27-16 29 18-22-5-10 6-6-6Z"/>
+          <path fill="#7eae94" d="M0 97Q45 70 112 101T264 112Q414 52 540 101V250H0Z"/>
+          <path fill="#acd194" d="M0 132Q130 87 232 117T455 114Q505 95 540 121V250H0Z"/>
+          <path fill="#77c2e6" d="M204 113Q291 143 263 183T343 250H238Q202 224 226 179T188 111Z"/>
+          <path fill="#8cbe80" d="M0 196Q82 168 172 196L214 250H0ZM540 166Q443 169 354 250H540Z"/>
+          <path stroke="#fcf1cf" stroke-width="27" fill="none" d="M-35 195Q68 140 160 188T332 184Q430 142 558 165"/>
+          <path stroke="#2674b8" stroke-width="3" stroke-dasharray="7 7" fill="none" d="M66 169Q115 165 160 188T332 184Q415 150 476 160"/>
+          <g transform="translate(33 131)">
+            <path fill="#fff3d8" d="M0 0h71v37H0Z"/><path fill="#39577a" d="M-5 2 3-14h65l8 16Z"/><path fill="#b3c9d6" d="M10 12h35v25H10Z"/><path stroke="#6a91aa" d="M10 19h35m-35 6h35m-35 6h35"/><path fill="#304a72" d="M52 12h11v25H52Z"/>
+          </g>
+          <g transform="translate(447 121)">
+            <path fill="#fff7e5" d="M0 0 21-20 42 0v37H0Z"/><path fill="#efb988" d="M42 0h24v37H42Z"/><path fill="#c6482a" d="M21-22h28L71 1H42Z"/><path stroke="#f76839" stroke-width="6" fill="none" d="M-5 3 21-21 45 3"/><path fill="#284766" d="M17 14h12v23H17Zm32-5h10v13H49Z"/>
+          </g>
+          <use href="#tree" transform="translate(14 157)"/><use href="#tree" transform="translate(122 170) scale(1.35)"/><use href="#tree" transform="translate(142 160) scale(.85)"/><use href="#tree" transform="translate(436 148) scale(.78)"/><use href="#tree" transform="translate(533 145) scale(1.2)"/>
+          <use href="#tree" transform="translate(61 250) scale(1.55)"/><use href="#tree" transform="translate(88 239)"/><use href="#tree" transform="translate(465 253) scale(1.6)"/><use href="#tree" transform="translate(502 251) scale(1.95)"/>
+          <g class="parcel">
+            <ellipse cx="0" cy="0" rx="32" ry="7" fill="#122f57" opacity=".2"/>
+            <path fill="#fff" d="M-12-22h24L0-5Z"/>
+            <path fill="#ffae48" stroke="#fff" stroke-width="8" stroke-linejoin="round" d="M-49-95 0-120 49-95V-43L0-18-49-43Z"/>
+            <path fill="#ff8634" d="M-49-95 0-70V-18L-49-43Z"/>
+            <path fill="#dc5224" d="M0-70 49-95V-43L0-18Z"/>
+            <path fill="#ffe1a0" d="m-31-104 14-7 49 25v20l-14 7v-20Z"/>
+            <path fill="#fff8ee" d="M-39-78-14-65V-45L-39-58Z"/>
+            <path stroke="#1d3551" stroke-width="2" d="M-35-72v11m4-9v11m3-9v11m5-9v11m4-9v11"/>
+          </g>
+        </svg>
+        <span class="badge" id="state">In transit</span>
+      </div>
+      <div class="facts">
+        <h2>Order #1842</h2>
+        <dl>
+          <div><dt>Last scan</dt><dd id="scan">Local depot</dd></div>
+          <div><dt>Carrier estimate</dt><dd id="estimate">Friday</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="draft" aria-live="polite" aria-atomic="true">
+      <h2>Customer reply</h2>
+      <p id="reply" tabindex="-1">Your parcel reached the local depot. The carrier currently expects to deliver it on Friday. You’ll find the latest estimate on the tracking page in your shipping email.</p>
+      <p class="rule"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></svg><span id="rule">Share Friday as the carrier’s estimate. Delivery can still change.</span></p>
+      <div class="actions">
+        <button id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg><span>Copy reply</span></button>
+        <button id="download"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download reply</button>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to switch scenarios and save your reply.</noscript>
+  <footer>
+    <p>This independent classroom example uses sample tracking data. It does not connect to Pango or send a reply.</p>
+    <p><a href="https://pango.ai/">Pango’s tracking tools ↗</a><a href="https://www.ycombinator.com/companies/pango">YC Summer 2026 ↗</a></p>
+  </footer>
+</main>
+</body>
+</html>

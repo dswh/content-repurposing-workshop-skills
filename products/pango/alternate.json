@@ -1,0 +1,60 @@
+{
+  "brand": "Pango  /  Class example",
+  "colors": [
+    "#EFF5FF",
+    "#111B33",
+    "#2054DB",
+    "#C9D5F0"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        75,
+        251,
+        535,
+        373
+      ],
+      "headline": "Where is my order?",
+      "caption": "A tracking link alone can\nleave the question open.",
+      "seconds": 3.6
+    },
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        92,
+        492,
+        488,
+        128
+      ],
+      "headline": "Give the last scan.",
+      "caption": "The sorting centre was the\nlast confirmed stop.",
+      "seconds": 3.6
+    },
+    {
+      "file": "stills/change.jpg",
+      "crop": [
+        617,
+        252,
+        523,
+        270
+      ],
+      "headline": "Who follows up?",
+      "caption": "Name the next action only\nif someone will take it.",
+      "seconds": 3.6
+    },
+    {
+      "file": "hero.jpg",
+      "crop": [
+        75,
+        251,
+        535,
+        373
+      ],
+      "headline": "Try both states.",
+      "caption": "Which reply would you send\nfor order #1842?",
+      "seconds": 3.6
+    }
+  ]
+}

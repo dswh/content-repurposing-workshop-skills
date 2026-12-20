@@ -2,15 +2,17 @@
 
 - Start with a question someone asks before trying your product.
 - Show the answer in one article. Use it to write an email, two social posts and two short videos.
-- [Try all three products](https://dswh.github.io/content-repurposing-workshop-skills/) · [Open the workshop](https://dswh.github.io/content-repurposing-workshop-skills/workshop.html) · [Download the files](https://github.com/dswh/content-repurposing-workshop-skills/archive/refs/heads/main.zip)
+- [Try all three exercises](https://dswh.github.io/content-repurposing-workshop-skills/) · [Open the workshop](https://dswh.github.io/content-repurposing-workshop-skills/workshop.html) · [Download the files](https://github.com/dswh/content-repurposing-workshop-skills/archive/refs/heads/main.zip)
 
 ## Try one example first
 
 | Product | Question | What to check |
 | --- | --- | --- |
-| [QuoteSplit](https://dswh.github.io/content-repurposing-workshop-skills/products/quotesplit/#try) | Can the deposit cover a ₹16,000 shoot? | Change 25% to 40%. Download the payment plan. [See the drafts](products/quotesplit/) |
-| [Pantry Picnic](https://dswh.github.io/content-repurposing-workshop-skills/products/pantry-picnic/#try) | What do I still need for dinner? | Remove Tomato and open Tomato rice. The list should show two tomatoes. [See the drafts](products/pantry-picnic/) |
-| [Afterword](https://dswh.github.io/content-repurposing-workshop-skills/products/afterword/#try) | Who agreed to test the signup form? | After Jo confirms Wednesday, change the last line. Check the CSV. [See the drafts](products/afterword/) |
+| [Elyra exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/elyra/#try) | Can a family of four sit together? | Mark Table 4 taken. The host must offer another option. [See the drafts](products/elyra/) |
+| [Pango exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/pango/#try) | Should the shop still promise Friday? | Switch to Tracking stuck. The date disappears. [See the drafts](products/pango/) |
+| [Rex exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/rex/#try) | What is holding up a ₹48,000 invoice? | Verify the purchase order match. Check who receives the draft. [See the drafts](products/rex/) |
+
+- The three companies are real. The interfaces, records and conversations are independent teaching examples. See [the company sources](research/README.md).
 
 ## Run it in Codex
 
@@ -25,23 +27,27 @@
 | [article-to-video](skills/article-to-video/SKILL.md) | Choose two scenes, capture evidence, edit and review. Includes [clipping from subtitles](skills/article-to-video/clips.md). |
 
 ~~~text
-Read products/quotesplit/product.md. Keep this exercise hypothetical.
-Use $social-posts with research/posts.json. Why do two creators disagree about 50% upfront?
-Use $product-writing to explain a ₹40,000 fee with a ₹20,000 shoot. Recalculate both splits.
-Use $article-to-video to plan two short edits. Check all numbers before reusing a screenshot.
-Use $social-posts again for an X post and a LinkedIn post.
-Save under outputs/design-practice. Keep the examples intact. Do not publish or spend credits.
+Read products/elyra/product.md. Use the fictional restaurant floor plan.
+Use $social-posts with research/posts.json. Compare the four restaurant posts.
+Use $product-writing for an article and an email. Explain what changes if Table 4 is taken.
+Use $article-to-video to plan two cuts. Show the chairs in one and the call in the other.
+Use $social-posts for separate X and LinkedIn drafts. Link to the exercise in each.
+Save under outputs/restaurant. Keep the examples intact. Do not publish or spend credits.
 ~~~
 
-- **Check your answer.** A quarter brings in ₹10,000. At 40% you get ₹16,000. Both leave a gap against a ₹20,000 bill.
+- **Check your answer.** Eight seats are free at first. After Table 4 is taken, four remain in two pairs. The family cannot sit together. Neither draft confirms a reservation.
 
 ## Use your own product
 
 - Run `python3 tools/studio.py new first-launch` or copy [the blank brief](starter/product.md) to a private working folder.
 - Fill in your facts. Run [the workflow prompt](starter/prompt.md) in Codex using your project name. Keep raw inputs and drafts in the ignored folders `inputs/` and `outputs/`. Never commit private material.
 - [Compare posts](https://dswh.github.io/content-repurposing-workshop-skills/research.html) or read the [research notes](research/README.md). The notes explain the 12 references and the GitHub writing skills. [The rendering guide](tools/README.md) covers local setup, optional Sculta, ElevenLabs and v2.video.
-- The videos in this repository use on-screen copy and no audio. The sample businesses are fictional. No form submits data. The links carry source tags. There is no tracking script or automatic publishing.
+- The videos in this repository use on-screen copy and no audio. No form submits data. The links carry source tags. There is no tracking script or automatic publishing.
 - Review the final claim and link with a real reader. Ask them to use the product and show what they got. A completed action is more useful than a prediction of virality.
+
+## Earlier examples
+
+- [Open the previous gallery](https://dswh.github.io/content-repurposing-workshop-skills/previous.html) for the calculator, cooking and meeting exercises.
 
 ## Reuse
 

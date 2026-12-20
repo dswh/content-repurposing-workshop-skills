@@ -28,5 +28,5 @@ description: Choose an article topic, then write a useful product blog post and 
 
 ## Try the example
 
-- [Product](../../products/quotesplit/product.md) · [Article](../../products/quotesplit/article.md) · [Email](../../products/quotesplit/newsletter.md)
-- The article shows the gap on a ₹40,000 quote. The email asks whether the deposit pays for the shoot. If the shoot costs ₹20,000, update both. A 40% deposit now falls ₹4,000 short.
+- [Product](../../products/elyra/product.md) · [Article](../../products/elyra/article.md) · [Email](../../products/elyra/newsletter.md)
+- The article shows why four free seats can leave a family split across the room. The email gives the host a question to ask. Try changing the seating rules. If the two tables can be joined, update both drafts.

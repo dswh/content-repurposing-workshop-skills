@@ -1,16 +1,16 @@
-# Which posts gave us a useful idea?
+# Which customer questions can we demonstrate?
 
-- A designer can get opposite answers to the same deposit question. Test the percentage against an actual bill.
-- We reviewed 116 returned rows across 12 SocialCrawl searches. The calls used 28 credits. Some rows can repeat. The first X search exposed only five rows to review. We did not page through the remaining results.
-- [Search terms and counts](searches.json) record the scope. [Twelve selected posts](posts.json) include source links, short excerpts, counts, observations and suggested tests.
-- Use `python3 tools/rank.py` to sort the selected examples. The order is local to each product and platform. We chose relevant examples after removing unrelated matches. They are not global rankings.
-- Posts vary in age and audience. Some results came from a backup search provider. Reactions and views can change. The counts provide no sales evidence.
+- Start with the words a customer uses. Check the company’s own description before choosing an example.
+- We reviewed 82 returned rows across seven SocialCrawl searches at a cost of 23 credits. Rows can overlap. We kept two relevant examples on each platform for each business.
+- [Search terms and counts](searches.json) record the scope. [Twelve selected posts](posts.json) include links, short excerpts, counts and a suggestion for each opening.
+- Run `python3 tools/rank.py` to rank these examples by likes on X and reactions on LinkedIn. This sample covers a small part of each platform. Counts can change and give no evidence of sales.
+- The posts illustrate a topic. The companies have no implied connection to the authors. Each exercise is an original classroom example.
 
-| Product | Useful X example | Useful LinkedIn example | What to test |
-| --- | --- | --- | --- |
-| QuoteSplit | [Marcel](https://x.com/marcelkargul/status/1957163694573412419) gives a fixed rule. The post had 368 likes and 66 replies. | [Anchal Tiwari](https://www.linkedin.com/feed/update/urn:li:activity:7475178393807007744) questions a fixed rule. The post had 163 reactions and 11 comments. | Can a 25% deposit cover the photographer’s bill? |
-| Pantry Picnic | [Chef Roro](https://x.com/rayzee_roland/status/2097718101290758550) pairs a short caption with food footage. The post had 3,728 likes and 142,737 views. | [Lael Giebel](https://www.linkedin.com/feed/update/urn:li:activity:7536790579909808128) counts portions in a household meal. The post had 24 reactions and 6 comments. | Show the dish. Remove one ingredient and reveal the exact quantity to buy. |
-| Afterword | [Willow](https://x.com/WillowVoiceAI/status/2133265574297817588) shows a new meeting feature. The post had 101 likes and 28,739 views. | [Rohit T](https://www.linkedin.com/feed/update/urn:li:activity:7539052440898269184) opens a launch with a question. The post had 415 reactions and 40 comments. | Ask who tests the form. Show a missing owner and a confirmed one. |
+| Company and YC batch | Company description | What to test |
+| --- | --- | --- |
+| [Elyra, Spring 2026](https://www.ycombinator.com/companies/elyra) | [Restaurant enquiries and table allocation](https://www.elyrasystems.com/) | Do the four free seats belong to one table? |
+| [Pango, Summer 2026](https://www.ycombinator.com/companies/pango) | [Tracking and customer support](https://pango.ai/) | Can the shop still quote the original delivery estimate? |
+| [Rex, Summer 2026](https://www.ycombinator.com/companies/rex-inc) | [Purchase orders and invoice enquiries](https://www.rex.inc/) | Can we verify the purchase order belongs to this job? |
 
 ## Why these skills?
 

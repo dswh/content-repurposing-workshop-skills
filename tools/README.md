@@ -14,11 +14,11 @@ python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install -r requirements.txt
 ffmpeg -version
-python3 tools/render.py products/quotesplit/story.json --out outputs/demo/short.mp4 --poster outputs/demo/cover.jpg
-python3 tools/render.py products/quotesplit/alternate.json --out outputs/demo/alternate.mp4
+python3 tools/render.py products/elyra/story.json --out outputs/demo/short.mp4 --poster outputs/demo/cover.jpg
+python3 tools/render.py products/elyra/alternate.json --out outputs/demo/alternate.mp4
 ~~~
 
-- [story.json](../products/quotesplit/story.json) is an editable cut list. The renderer reads paths relative to the story. The source article and narration explain the choices. The renderer uses the supplied shots. It does not infer a script from text.
+- [story.json](../products/elyra/story.json) is an editable cut list. The renderer reads paths relative to the story. The source article and captions explain the choices. The renderer uses the supplied shots. It does not infer a script from text.
 - Set `brand` and four colors for the background, text, highlight and divider. Copy the media you can use. Update each `file`, `headline` and `caption`. Use a line break for a new line. Limit headlines to two lines and captions to three.
 - Use `crop` for a close-up. The four pixel values are left, top, width and height. Remove the field for a complete frame. The `seconds` field controls the edit. A clip starts at its first frame and holds the last frame if needed.
 - With no audio file, the renderer produces a silent, caption-led MP4. To include authorized audio, add the optional object below to the story. Copy your own files next to the JSON. Use only the keys you need. Listen through the end because the picture sets the final length.
