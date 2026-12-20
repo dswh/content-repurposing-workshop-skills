@@ -1,0 +1,73 @@
+{
+  "brand": "Afterword",
+  "colors": [
+    "#111321",
+    "#F6F5FF",
+    "#B9ADFF",
+    "#38384F"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "stills/open.jpg",
+      "seconds": 4.5,
+      "headline": "Page approved.\nWho tests it?",
+      "caption": "Read the last line.\nWho checks the signup form?",
+      "crop": [
+        100,
+        88,
+        477,
+        206
+      ]
+    },
+    {
+      "file": "stills/open.jpg",
+      "seconds": 3.5,
+      "headline": "Three tasks.\nTwo owners.",
+      "caption": "The mobile check has\nno owner or date.",
+      "crop": [
+        636,
+        37,
+        540,
+        310
+      ]
+    },
+    {
+      "file": "stills/open.jpg",
+      "seconds": 2.6,
+      "headline": "Ask one question.",
+      "caption": "Who can check the form,\nand by when?",
+      "crop": [
+        646,
+        238,
+        351,
+        102
+      ]
+    },
+    {
+      "file": "stills/agreed.jpg",
+      "seconds": 3.45,
+      "headline": "Jo confirms\nWednesday.",
+      "caption": "Update the note once\nJo agrees.",
+      "crop": [
+        641,
+        333,
+        384,
+        102
+      ]
+    },
+    {
+      "file": "stills/agreed.jpg",
+      "seconds": 3.4,
+      "headline": "Check your notes.",
+      "caption": "Try Afterword.\nReview the draft first.",
+      "crop": [
+        630,
+        139,
+        550,
+        424
+      ]
+    }
+  ],
+  "voiceover": "The client approved the page. So who checks the signup form? Two tasks have owners. One is still open. Ask who will check it, and by when. Once Jo confirms Wednesday, update the note. Try your own notes in Afterword."
+}

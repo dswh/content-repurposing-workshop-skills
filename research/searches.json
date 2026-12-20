@@ -1,0 +1,123 @@
+[
+  {
+    "key": "notes0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"meeting notes\" filter:videos -filter:replies -filter:retweets lang:en",
+      "sort": "top"
+    },
+    "reviewed": 5,
+    "credits": 1
+  },
+  {
+    "key": "notes1",
+    "endpoint": "linkedin/search/posts",
+    "params": {
+      "query": "meeting notes",
+      "sort_by": "relevance",
+      "date_posted": "past_month"
+    },
+    "reviewed": 10,
+    "credits": 5
+  },
+  {
+    "key": "invoice0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "(\"upfront\" OR \"deposit\") (freelance OR freelancer OR clients) min_faves:50 -filter:retweets -filter:replies lang:en",
+      "sort": "top"
+    },
+    "reviewed": 10,
+    "credits": 1
+  },
+  {
+    "key": "invoice1",
+    "endpoint": "linkedin/search/posts",
+    "params": {
+      "query": "upfront payment freelancers",
+      "sort_by": "relevance"
+    },
+    "reviewed": 10,
+    "credits": 5
+  },
+  {
+    "key": "rice0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"leftover rice\" filter:videos min_faves:100 -filter:retweets lang:en",
+      "sort": "top"
+    },
+    "reviewed": 8,
+    "credits": 1
+  },
+  {
+    "key": "rice1",
+    "endpoint": "linkedin/search/posts",
+    "params": {
+      "query": "food waste leftovers",
+      "sort_by": "relevance"
+    },
+    "reviewed": 10,
+    "credits": 5
+  },
+  {
+    "key": "follow0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "(\"meeting notes\" OR \"meeting summaries\") (\"action items\" OR \"follow-up\" OR \"follow-ups\") filter:videos min_faves:30 lang:en",
+      "sort": "top"
+    },
+    "reviewed": 6,
+    "credits": 1
+  },
+  {
+    "key": "follow1",
+    "endpoint": "linkedin/search/posts",
+    "params": {
+      "query": "meeting action items",
+      "sort_by": "relevance"
+    },
+    "reviewed": 10,
+    "credits": 5
+  },
+  {
+    "key": "deposit0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"50% upfront\" client -filter:replies -filter:retweets lang:en",
+      "sort": "top"
+    },
+    "reviewed": 16,
+    "credits": 1
+  },
+  {
+    "key": "recipe0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"fried rice\" recipe filter:videos -filter:replies min_faves:300 lang:en",
+      "sort": "top"
+    },
+    "reviewed": 10,
+    "credits": 1
+  },
+  {
+    "key": "cash0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"freelancers\" \"upfront\" -filter:replies lang:en",
+      "sort": "top"
+    },
+    "reviewed": 6,
+    "credits": 1
+  },
+  {
+    "key": "cook0",
+    "endpoint": "twitter/search/tweets",
+    "params": {
+      "query": "\"tomato rice\" filter:videos -filter:replies lang:en",
+      "sort": "top"
+    },
+    "reviewed": 15,
+    "credits": 1
+  }
+]

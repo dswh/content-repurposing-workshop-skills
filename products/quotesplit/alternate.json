@@ -1,0 +1,60 @@
+{
+  "brand": "QuoteSplit",
+  "colors": [
+    "#FAF3E8",
+    "#211C19",
+    "#BD421B",
+    "#E9D6C2"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "hero.jpg",
+      "seconds": 3.2,
+      "headline": "Can 25% cover\na ₹16,000 shoot?",
+      "caption": "The quote is ₹40,000.\nThe deposit is ₹10,000.",
+      "crop": [
+        613,
+        89,
+        570,
+        595
+      ]
+    },
+    {
+      "file": "hero.jpg",
+      "seconds": 2.8,
+      "headline": "You’re ₹6,000\nshort.",
+      "caption": "Check your first bill before\nyou agree on the deposit.",
+      "crop": [
+        675,
+        236,
+        458,
+        202
+      ]
+    },
+    {
+      "file": "stills/forty.jpg",
+      "seconds": 3.4,
+      "headline": "What if you\nagree on 40%?",
+      "caption": "₹16,000 pays for the shoot.\n₹24,000 is due later.",
+      "crop": [
+        675,
+        236,
+        458,
+        202
+      ]
+    },
+    {
+      "file": "stills/forty.jpg",
+      "seconds": 3.4,
+      "headline": "Same ₹40,000 fee.",
+      "caption": "Try both splits in QuoteSplit.\nDownload the plan.",
+      "crop": [
+        613,
+        89,
+        570,
+        595
+      ]
+    }
+  ]
+}

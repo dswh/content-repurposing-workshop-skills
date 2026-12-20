@@ -1,8 +1,3 @@
----
-name: cut-by-words
-description: Find exact spoken phrases in a local SRT transcript, preview the selection and cut the matching passage from an authorized recording with FFmpeg. Use for making a rough cut, a portrait review copy and matching subtitles.
----
-
 # Cut by words
 
 - Work from a local recording the user can reuse and a matching SRT.

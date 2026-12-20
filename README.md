@@ -1,91 +1,48 @@
-# Content repurposing workshop
+# Make content for your product
 
-- A customer asks a question you have already answered in a video. Find the passage that helps them decide what to do next.
-- Turn it into a post, an Instagram draft and a captioned clip using three skills.
-- Start with the example below or bring a recording you have permission to reuse.
+- Start with a question someone asks before trying your product.
+- Show the answer in one article. Use it to write an email, two social posts and two short videos.
+- [Try all three products](https://dswh.github.io/content-repurposing-workshop-skills/) · [Open the workshop](https://dswh.github.io/content-repurposing-workshop-skills/workshop.html) · [Download the files](https://github.com/dswh/content-repurposing-workshop-skills/archive/refs/heads/main.zip)
 
-## Choose a skill
+## Try one example first
 
-| I want to... | Skill | What I get |
+| Product | Question | What to check |
 | --- | --- | --- |
-| Find useful ideas and write for a specific reader | [content-engine](skills/content-engine/SKILL.md) | Ranked ideas, source lines and drafts for LinkedIn, X or a newsletter |
-| Pick between a Reel, carousel and Story | [ig-repurpose](skills/ig-repurpose/SKILL.md) | A format recommendation, opening, caption and exact passage when available |
-| Cut a passage without entering timestamps | [cut-by-words](skills/cut-by-words/SKILL.md) | A local MP4, matching SRT and a JSON record of the edit |
+| [QuoteSplit](https://dswh.github.io/content-repurposing-workshop-skills/products/quotesplit/#try) | Can the deposit cover a ₹16,000 shoot? | Change 25% to 40%. Download the payment plan. [See the drafts](products/quotesplit/) |
+| [Pantry Picnic](https://dswh.github.io/content-repurposing-workshop-skills/products/pantry-picnic/#try) | What do I still need for dinner? | Remove Tomato and open Tomato rice. The list should show two tomatoes. [See the drafts](products/pantry-picnic/) |
+| [Afterword](https://dswh.github.io/content-repurposing-workshop-skills/products/afterword/#try) | Who agreed to test the signup form? | After Jo confirms Wednesday, change the last line. Check the CSV. [See the drafts](products/afterword/) |
 
-## Get started
+## Run it in Codex
 
-- Download the ZIP from GitHub’s **Code** menu and extract it, or clone this repository.
-- Open the extracted project folder in Codex or Claude Code. The prompts use explicit paths so they also work when the skills menu is empty.
-- The first two skills work with pasted text. No media setup is needed.
-- To make a clip, use a local recording and its matching SRT subtitle file. Install [Python](https://www.python.org/downloads/) 3.9 or newer and [FFmpeg](https://ffmpeg.org/download.html) with ffprobe and libx264. Burned captions also require the subtitles filter.
-- Keep your material in a local folder named `inputs/` and new drafts in `outputs/`. Both folders are excluded from Git.
+- Clone the repository or extract the ZIP. Open the project folder in Codex. Open `index.html` locally for the examples. No key is needed to use the pages or read the saved research.
+- Choose a product. Start with the prompt below. Replace the product folder when trying another case.
+- If a shortcut is missing, point Codex to the linked SKILL.md file. The repository includes three skills.
 
-## Try the writing skills with this sample
-
-This fictional example is a training exercise. Paste it with the first prompt.
-
-```text
-Read skills/content-engine/SKILL.md.
-My reader runs a small sales team.
-Find the most useful decision in this excerpt and give me its source line.
-Write a LinkedIn post that teaches the decision without promising results.
-
-Our form sent every enquiry to a shared inbox.
-Two salespeople could see a message, but neither knew who should reply.
-We added an owner field to the CRM.
-Now a message without an owner goes into a review queue.
-We have not measured whether replies are faster.
-```
-
-**Check the draft.** The team changed how it assigns work. A claim that replies got faster would be unsupported.
-
-```text
-Read skills/ig-repurpose/SKILL.md.
-Using the same excerpt, choose a Reel, carousel or Story.
-Tell me why the format helps this audience. Draft one piece.
-Separate the source wording from anything you add.
-Check that it makes sense to someone who missed the original.
-```
-
-**Check the format.** A carousel could help a team trace an enquiry from the form to the owner. A Reel could show what happens when the owner field is empty.
-
-## Cut a passage from your recording
-
-Put a video and captions from the same edit in `inputs/`. Start a new chat for your recording.
-
-```text
-Read skills/cut-by-words/SKILL.md.
-Check the local tools and identify the video and matching SRT in inputs/.
-Find two passages that answer a buyer question.
-Preview both with the included script. Show the nearby lines and flag missing context.
-Wait for me to pick one before exporting.
-```
-
-```text
-Use the first passage. Save the original framing as outputs/answer.mp4.
-Also make outputs/portrait.mp4 with --portrait.
-Keep the matching subtitles and edit records. Verify picture and sound.
-Tell me what still needs human review. Keep everything local.
-```
-
-## Check before handing it over
-
-- Listen to both edges. Does a word get cut off? Did the next sentence change the claim?
-- Watch on mute. Can you still see the gesture, labels and exceptions?
-- Review the caption against the recording. Keep the speaker’s actual words separate from new headlines.
-- Give the owner the clip, the matching subtitles, the copy and one note about anything still uncertain.
-
-## Common fixes
-
-| What happened? | What to try |
+| Skill | When to use it |
 | --- | --- |
-| I have a video but no SRT. | Export subtitles from the same edit. The skill also describes a local Whisper option. |
-| A phrase matched twice. | Include a few more words from the same sentence. |
-| A phrase starts inside a subtitle block. | Choose the full block or correct its boundary in a copy of the SRT. |
-| The portrait video has tiny labels. | The cutter keeps the full picture. Reframe individual shots in an editor before publishing. |
-| FFmpeg cannot burn captions. | Use `--portrait --no-burn` and import the matching SRT into your editor. |
+| [social-posts](skills/social-posts/SKILL.md) | Study real posts. Return after writing the article to make separate X and LinkedIn drafts. |
+| [product-writing](skills/product-writing/SKILL.md) | Choose a topic, work through one example and write an email that stands on its own. |
+| [article-to-video](skills/article-to-video/SKILL.md) | Choose two scenes, capture evidence, edit and review. Includes [clipping from subtitles](skills/article-to-video/clips.md). |
 
-## Credits
+~~~text
+Read products/quotesplit/product.md. Keep this exercise hypothetical.
+Use $social-posts with research/posts.json. Why do two creators disagree about 50% upfront?
+Use $product-writing to explain a ₹40,000 fee with a ₹20,000 shoot. Recalculate both splits.
+Use $article-to-video to plan two short edits. Check all numbers before reusing a screenshot.
+Use $social-posts again for an X post and a LinkedIn post.
+Save under outputs/design-practice. Keep the examples intact. Do not publish or spend credits.
+~~~
 
-- The two writing skills are self-contained workshop adaptations of [ECC](https://github.com/affaan-m/ECC) and [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill). The source links and MIT notices are in their skill folders.
-- The local cutter uses Python’s standard library and your FFmpeg installation.
+- **Check your answer.** A quarter brings in ₹10,000. At 40% you get ₹16,000. Both leave a gap against a ₹20,000 bill.
+
+## Use your own product
+
+- Run `python3 tools/studio.py new first-launch` or copy [the blank brief](starter/product.md) to a private working folder.
+- Fill in your facts. Run [the workflow prompt](starter/prompt.md) in Codex using your project name. Keep raw inputs and drafts in the ignored folders `inputs/` and `outputs/`. Never commit private material.
+- [Compare posts](https://dswh.github.io/content-repurposing-workshop-skills/research.html) or read the [research notes](research/README.md). The notes explain the 12 references and the GitHub writing skills. [The rendering guide](tools/README.md) covers local setup, optional Sculta, ElevenLabs and v2.video.
+- The videos in this repository use on-screen copy and no audio. The sample businesses are fictional. No form submits data. The links carry source tags. There is no tracking script or automatic publishing.
+- Review the final claim and link with a real reader. Ask them to use the product and show what they got. A completed action is more useful than a prediction of virality.
+
+## Reuse
+
+- You may reuse and adapt the original workshop instructions, example copy and code for your own work. Keep the supplied font licenses with the fonts. Linked posts and third-party tools remain subject to their owners’ terms.

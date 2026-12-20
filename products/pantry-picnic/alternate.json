@@ -1,0 +1,48 @@
+{
+  "brand": "Pantry Picnic",
+  "colors": [
+    "#FFEB98",
+    "#192D21",
+    "#9F301D",
+    "#E5C773"
+  ],
+  "source": "article.md",
+  "shots": [
+    {
+      "file": "hero.jpg",
+      "seconds": 2.7,
+      "headline": "Dinner for two?",
+      "caption": "Start with two cups\nof cooked rice.",
+      "crop": [
+        573,
+        106,
+        637,
+        564
+      ]
+    },
+    {
+      "file": "stills/ready.jpg",
+      "seconds": 3.8,
+      "headline": "Check all five\ningredients.",
+      "caption": "Select Tomato rice.\nCheck quantities, oil and salt.",
+      "crop": [
+        340,
+        310,
+        587,
+        370
+      ]
+    },
+    {
+      "file": "stills/ready.jpg",
+      "seconds": 3.6,
+      "headline": "Nothing to buy.",
+      "caption": "Open Pantry Picnic and\ndownload the dinner plan.",
+      "crop": [
+        349,
+        79,
+        569,
+        375
+      ]
+    }
+  ]
+}
