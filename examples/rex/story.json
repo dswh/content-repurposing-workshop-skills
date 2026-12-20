@@ -1,0 +1,62 @@
+{
+  "brand": "Rex",
+  "source": "article.md",
+  "url": "https://www.rex.inc/order-po-readiness",
+  "layout": "ledger",
+  "colors": [
+    "#FAF9F6",
+    "#04242B",
+    "#F5F4F0",
+    "#04242B"
+  ],
+  "shots": [
+    {
+      "file": "feature.jpg",
+      "crop": [
+        812,
+        100,
+        352,
+        180
+      ],
+      "headline": "Which payment\nterm is right?",
+      "caption": "The agreement says Net 30.\nThe invoice says Net 45.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        816,
+        111,
+        348,
+        102
+      ],
+      "headline": "One invoice.\nTwo terms.",
+      "caption": "Rex flags the mismatch.\nThat leaves a decision for finance.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        447,
+        108,
+        356,
+        163
+      ],
+      "headline": "Check the\nagreement.",
+      "caption": "Confirm the approved terms\nbefore changing the invoice.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        811,
+        113,
+        355,
+        238
+      ],
+      "headline": "What should\nbilling check?",
+      "caption": "Open the terms example on\nRex’s purchase order page.",
+      "seconds": 4
+    }
+  ]
+}

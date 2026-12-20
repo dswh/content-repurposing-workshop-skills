@@ -1,0 +1,62 @@
+{
+  "brand": "Elyra",
+  "source": "article.md",
+  "url": "https://www.elyrasystems.com/platform/voice-agent",
+  "layout": "editorial",
+  "colors": [
+    "#FAF8F5",
+    "#09090B",
+    "#F3EFE8",
+    "#FFFFFF"
+  ],
+  "shots": [
+    {
+      "file": "room.jpg",
+      "crop": [
+        34,
+        259,
+        378,
+        282
+      ],
+      "headline": "A guest needs\na call back.",
+      "caption": "What will the host know when\nthey pick up the phone?",
+      "seconds": 4
+    },
+    {
+      "file": "benefits.jpg",
+      "crop": [
+        12,
+        291,
+        333,
+        100
+      ],
+      "headline": "Keep the\ncontext.",
+      "caption": "Elyra describes passing the\nrequest to the team.",
+      "seconds": 4
+    },
+    {
+      "file": "benefits.jpg",
+      "crop": [
+        13,
+        525,
+        336,
+        132
+      ],
+      "headline": "Ask to see\nthe message.",
+      "caption": "Can the host tell what the\nguest needs from that note?",
+      "seconds": 4
+    },
+    {
+      "file": "room.jpg",
+      "crop": [
+        438,
+        259,
+        378,
+        282
+      ],
+      "headline": "Would they have\nto start over?",
+      "caption": "Compare the original request\nwith the callback note.",
+      "seconds": 4
+    }
+  ]
+}

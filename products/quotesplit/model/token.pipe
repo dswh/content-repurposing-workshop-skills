@@ -1,9 +1,0 @@
-# Turned blank with a raised rounded lip and two bevels on the edge.
-coin = revolve([(0,0),(.934,0),(.964,.006),(.986,.021),(.998,.042),(1,.06),(1,.205),(.996,.229),(.985,.249),(.960,.265),(.937,.269),(.915,.269),(.895,.265),(.880,.253),(.864,.242),(.848,.238),(0,.238)],segs=128) | smooth(31) | mat("enamel",color=(.003,.133,.133),metallic=.15,roughness=.31)
-# A narrow inlay follows the circumference.
-band = pipe(1.002,.992,.02,segs=128) | align_z0(.119) | smooth(32) | mat("brass",color=(.95,.65,.34),metallic=.6,roughness=.27)
-lip = torus(.928,.013,segs=96,rings=10) | move(0,0,.264) | smooth(40) | mat("brass",color=(.95,.65,.34),metallic=.6,roughness=.27)
-# Raised registration marks around the rim.
-ticks = box(.055,.019,.012) | move(.790,0,.243) | radial(48,r=0) | mat("brass",color=(.95,.65,.34),metallic=.6,roughness=.27)
-# One continuous rupee silhouette, with no font dependency.
-rupee = extrude2d([(-.339,.507),(.366,.507),(.303,.395),(.099,.395),(.143,.353),(.172,.302),(.185,.261),(.365,.261),(.303,.150),(.188,.150),(.171,.088),(.146,.033),(.107,-.017),(.055,-.060),(-.011,-.095),(-.090,-.116),(.273,-.52),(.071,-.52),(-.336,-.057),(-.336,-.006),(-.192,-.006),(-.126,.001),(-.070,.016),(-.019,.046),(.014,.086),(.031,.150),(-.357,.150),(-.296,.261),(.026,.261),(.006,.30),(-.029,.337),(-.084,.370),(-.148,.389),(-.220,.395),(-.407,.395)],.237,.282) | mat("gold",color=(1,.795,.477),metallic=.55,roughness=.25)

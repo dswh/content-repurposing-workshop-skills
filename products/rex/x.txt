@@ -1,8 +1,0 @@
-A missing PO number puts a ₹48,000 invoice on hold.
-
-PO-318 is approved. Does it cover this job?
-
-If you’re unsure, ask the team. Once they confirm, give the customer the number.
-
-Try the Rex classroom example
-https://dswh.github.io/content-repurposing-workshop-skills/products/rex/?utm_source=x&utm_medium=social&utm_campaign=business_messages#try

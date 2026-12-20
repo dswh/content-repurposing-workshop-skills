@@ -8,15 +8,15 @@
 
 | Company and YC batch | Company description | What to test |
 | --- | --- | --- |
-| [Elyra, Spring 2026](https://www.ycombinator.com/companies/elyra) | [Restaurant enquiries and table allocation](https://www.elyrasystems.com/) | Do the four free seats belong to one table? |
-| [Pango, Summer 2026](https://www.ycombinator.com/companies/pango) | [Tracking and customer support](https://pango.ai/) | Can the shop still quote the original delivery estimate? |
-| [Rex, Summer 2026](https://www.ycombinator.com/companies/rex-inc) | [Purchase orders and invoice enquiries](https://www.rex.inc/) | Can we verify the purchase order belongs to this job? |
+| [Elyra, Spring 2026](https://www.ycombinator.com/companies/elyra) | [Restaurant enquiries and table allocation](https://www.elyrasystems.com/) | What happens if a transfer goes unanswered? |
+| [Pango, Summer 2026](https://www.ycombinator.com/companies/pango) | [Tracking and customer support](https://pango.ai/) | Which support questions can the agent finish on its own? |
+| [Rex, Summer 2026](https://www.ycombinator.com/companies/rex-inc) | [Purchase orders and invoice enquiries](https://www.rex.inc/) | What if the invoice and agreement show different terms? |
 
-## Why these skills?
+## Which writing methods informed the skill?
 
 - For an article, [ECC article-writing](https://github.com/affaan-m/ECC/blob/main/skills/article-writing/SKILL.md) starts with a concrete example and checks the writer’s voice. Its repository had 325,283 stars when checked.
 - For email, [Anthropic content-creation](https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/content-creation/SKILL.md) separates subject, preview and action. Its repository had 38,474 stars.
 - For social drafts, [Corey Haines’ social skill](https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md) starts with the audience and the story. Its repository had 67,307 stars.
-- Those numbers describe repositories. We chose the methods for their fit with the examples. The three local skills are original workshop instructions. You can run them without installing any upstream collection.
+- Those numbers describe repositories. We chose the methods for their fit with the examples. The single local skill combines the methods as original workshop instructions. You can run them without installing any upstream collection.
 - [X’s writing guidance](https://business.x.com/en/basics/get-your-business-started-with-x) favours conversational, concise posts. [LinkedIn’s feed guidance](https://news.linkedin.com/2026/ImprovingTheFeed) discourages generic recycled posts and engagement bait.
-- [Refresh a sample with SocialCrawl](../skills/social-posts/research.md). Save a new file when the buyer or topic changes.
+- [Refresh a sample with SocialCrawl](../skills/brand-to-content/references/research.md). Save a new file when the buyer or topic changes.

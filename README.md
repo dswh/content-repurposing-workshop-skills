@@ -1,54 +1,39 @@
-# Make content for your product
+# Turn a real website into content for your business
 
-- Start with a question someone asks before trying your product.
-- Show the answer in one article. Use it to write an email, two social posts and two short videos.
-- [Try all three exercises](https://dswh.github.io/content-repurposing-workshop-skills/) · [Open the workshop](https://dswh.github.io/content-repurposing-workshop-skills/workshop.html) · [Download the files](https://github.com/dswh/content-repurposing-workshop-skills/archive/refs/heads/main.zip)
+- Start with the question your buyer needs answered. Who approves a refund above the support agent’s limit?
+- Open [Pango’s customer service page](https://pango.ai/products/customer-service). Its example shows a £180 refund and a £150 limit. The case goes to a person. That one detail can carry a whole story.
+- [Open the complete workshop](https://dswh.github.io/content-repurposing-workshop-skills/) or [download the files](https://github.com/dswh/content-repurposing-workshop-skills/archive/refs/heads/main.zip). The saved material works offline in index.html.
 
-## Try one example first
+## Run one skill in Codex
 
-| Product | Question | What to check |
-| --- | --- | --- |
-| [Elyra exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/elyra/#try) | Can a family of four sit together? | Mark Table 4 taken. The host must offer another option. [See the drafts](products/elyra/) |
-| [Pango exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/pango/#try) | Should the shop still promise Friday? | Switch to Tracking stuck. The date disappears. [See the drafts](products/pango/) |
-| [Rex exercise](https://dswh.github.io/content-repurposing-workshop-skills/products/rex/#try) | What is holding up a ₹48,000 invoice? | Verify the purchase order match. Check who receives the draft. [See the drafts](products/rex/) |
-
-- The three companies are real. The interfaces, records and conversations are independent teaching examples. See [the company sources](research/README.md).
-
-## Run it in Codex
-
-- Clone the repository or extract the ZIP. Open the project folder in Codex. Open `index.html` locally for the examples. No key is needed to use the pages or read the saved research.
-- Choose a product. Start with the prompt below. Replace the product folder when trying another case.
-- If a shortcut is missing, point Codex to the linked SKILL.md file. The repository includes three skills.
-
-| Skill | When to use it |
-| --- | --- |
-| [social-posts](skills/social-posts/SKILL.md) | Study real posts. Return after writing the article to make separate X and LinkedIn drafts. |
-| [product-writing](skills/product-writing/SKILL.md) | Choose a topic, work through one example and write an email that stands on its own. |
-| [article-to-video](skills/article-to-video/SKILL.md) | Choose two scenes, capture evidence, edit and review. Includes [clipping from subtitles](skills/article-to-video/clips.md). |
+- Open this repository as a project. The only skill is [brand-to-content](skills/brand-to-content/SKILL.md). If the shortcut is unavailable, ask Codex to read that file. The skill folder can also be copied to your personal skills directory.
+- Replace the URL below. Keep the first run focused on what to make. Reading the saved examples requires no keys or paid research.
 
 ~~~text
-Read products/elyra/product.md. Use the fictional restaurant floor plan.
-Use $social-posts with research/posts.json. Compare the four restaurant posts.
-Use $product-writing for an article and an email. Explain what changes if Table 4 is taken.
-Use $article-to-video to plan two cuts. Show the chairs in one and the call in the other.
-Use $social-posts for separate X and LinkedIn drafts. Link to the exercise in each.
-Save under outputs/restaurant. Keep the examples intact. Do not publish or spend credits.
+Use $brand-to-content on https://pango.ai/
+Study the original landing page and one feature page.
+Show me what you measured on desktop and mobile.
+Explain what the brand does, who buys it and what the page proves.
+Suggest three buyer questions. Pick one and explain why.
+Plan an article, a newsletter, two short videos, an X post and a LinkedIn post.
+Link each idea to the real evidence and destination.
+Save the brief in outputs/my-brand/. Leave the website untouched.
+Use no paid tools. Do not publish.
 ~~~
 
-- **Check your answer.** Eight seats are free at first. After Table 4 is taken, four remain in two pairs. The family cannot sit together. Neither draft confirms a reservation.
+## Compare the original sites
 
-## Use your own product
+| Official website | Question to test | Study and files |
+| --- | --- | --- |
+| [Pango](https://pango.ai/) | Who approves a £180 refund? | [Brief](examples/pango/product.md) · [Drafts](examples/pango/) |
+| [Elyra](https://www.elyrasystems.com/) | What if nobody answers the transfer? | [Brief](examples/elyra/product.md) · [Drafts](examples/elyra/) |
+| [Rex](https://www.rex.inc/) | Why do two payment terms disagree? | [Brief](examples/rex/product.md) · [Drafts](examples/rex/) |
 
-- Run `python3 tools/studio.py new first-launch` or copy [the blank brief](starter/product.md) to a private working folder.
-- Fill in your facts. Run [the workflow prompt](starter/prompt.md) in Codex using your project name. Keep raw inputs and drafts in the ignored folders `inputs/` and `outputs/`. Never commit private material.
-- [Compare posts](https://dswh.github.io/content-repurposing-workshop-skills/research.html) or read the [research notes](research/README.md). The notes explain the 12 references and the GitHub writing skills. [The rendering guide](tools/README.md) covers local setup, optional Sculta, ElevenLabs and v2.video.
-- The videos in this repository use on-screen copy and no audio. No form submits data. The links carry source tags. There is no tracking script or automatic publishing.
-- Review the final claim and link with a real reader. Ask them to use the product and show what they got. A completed action is more useful than a prediction of virality.
+- For each study, compare home.jpg and phone.jpg with styles.json. Read product.md for the decisions. Inspect the article, newsletter, social drafts and two captioned videos. The second edit is alternate.mp4.
+- These are independent teaching examples. The website screenshots and marks belong to the respective companies. Values seen on their sites are observations. No official style manual, company approval or customer outcome is implied.
+- Reuse the original skill and code. Replace the source material with your own or licensed assets for a campaign. Retain the provided font licences.
 
-## Earlier examples
+## Use your own business
 
-- [Open the previous gallery](https://dswh.github.io/content-repurposing-workshop-skills/previous.html) for the calculator, cooking and meeting exercises.
-
-## Reuse
-
-- You may reuse and adapt the original workshop instructions, example copy and code for your own work. Keep the supplied font licenses with the fonts. Linked posts and third-party tools remain subject to their owners’ terms.
+- Open [the workflow](starter/prompt.md) for an optional production pass. [The tools guide](tools/README.md) covers rendering, clipping, optional audio and private feedback.
+- Use [the saved research](research/README.md) to see how public posts informed the openings. Each draft links directly to a real feature page. Nothing here sends messages, publishes to a social network or tracks visitors.

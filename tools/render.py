@@ -1,49 +1,80 @@
-"""Render one vertical story from a local JSON file with Pillow and FFmpeg."""
+"""Compose a vertical video from source captures, a colour palette and a shot list."""
 import argparse
 import json
 from pathlib import Path
 from subprocess import Popen, PIPE, run
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-FONT = Path(__file__).parent / "type" / "Manrope.ttf"
+TYPE = Path(__file__).parent / "type"
 W, H, FPS = 720, 1280, 24
 
 
-def font(size, weight):
-    face = ImageFont.truetype(str(FONT), size)
-    face.set_variation_by_name(weight)
-    return face
+def font(face, size, weight=400):
+    if face == 'Georgia':
+        for path in ['/System/Library/Fonts/Supplemental/Georgia.ttf', 'C:/Windows/Fonts/georgia.ttf']:
+            if Path(path).is_file():
+                return ImageFont.truetype(path, size)
+        face = 'Playfair'
+    f = ImageFont.truetype(str(TYPE / (face + '.ttf')), size)
+    if face == 'Inter':
+        f.set_variation_by_axes([32 if size > 42 else 14, weight])
+    return f
 
 
-def fit(draw, lines, size, weight):
-    for n in range(size, 25, -1):
-        face = font(n, weight)
-        if max(draw.textlength(t, font=face) for t in lines) <= 616:
-            return face
-    raise ValueError("Break this text into shorter lines: " + " ".join(lines))
+def write(d, lines, face, size, y, ink, center=False, italic=False, width=610, leading=1.08, weight=400):
+    lines = lines.splitlines()
+    for px in range(size, 24, -1):
+        faces = [font('PlayfairItalic' if italic and i == len(lines)-1 else face, px, weight) for i in range(len(lines))]
+        if all(d.textlength(s, font=f) < width for s,f in zip(lines,faces)):
+            break
+    else:
+        raise ValueError('Shorten '+str(lines))
+    for i, (s, f) in enumerate(zip(lines, faces)):
+        d.text((360 if center else 54, y+i*round(leading*px)),s,font=f,fill=ink,anchor='ma' if center else 'la')
+    return y+round(len(lines)*px*leading)
 
 
-def frame_base(doc, shot, index):
-    paper, ink, accent, rule = doc["colors"]
-    frame = Image.new("RGB", (W, H), paper)
-    d = ImageDraw.Draw(frame)
-    for label, size, y, weight, color in [
-        ("headline", 68, 87, "ExtraBold", ink),
-        ("caption", 39, 858, "Bold", ink)
-    ]:
-        lines = shot[label].split("\n")
-        if len(lines) > (2 if label == "headline" else 3):
-            raise ValueError("Use two headline lines and up to three caption lines")
-        face = fit(d, lines, size, weight)
-        for j, line in enumerate(lines):
-            d.text((52, y + j * (size + 9)), line, fill=color, font=face, anchor="lt")
-    d.line((52, 1053, 668, 1053), rule, 2)
-    d.text((52, 1091), doc["brand"], fill=ink, font=font(32, "ExtraBold"), anchor="lt")
-    d.text((668, 1095), f'{index + 1:02} / {len(doc["shots"]):02}', fill=accent,
-           font=font(26, "Bold"), anchor="rt")
-    return frame
+def compose(doc, shot, pic, index):
+    paper, ink, tint, detail = doc['colors']
+    mode = doc['layout']
+    center = mode == 'center'
+    photo = mode == 'editorial' and shot['file'].endswith('room.jpg')
+    canvas = Image.new('RGB', (W,H), paper)
+    d = ImageDraw.Draw(canvas)
+    y, w, h, radius = 535, 612, 405, 0
+    if mode == 'editorial':
+        if photo:
+            w,h,y = 720,530,265
+            pic = ImageOps.fit(pic, (w,h), method=Image.Resampling.LANCZOS)
+        else:
+            d.rectangle((0,334,W,745),fill=detail)
+        write(d,shot['headline'],'Playfair',79,574 if photo else 78,ink,italic=True)
+    elif center:
+        w,h,radius=610,393,24
+        d.rounded_rectangle((31,310,689,758),radius=32,fill=tint if index%2==0 else detail)
+        write(d,shot['headline'],'Inter',78,82,ink,True,leading=1.01)
+    elif mode == 'ledger':
+        d.line((54,69,666,69),fill=ink,width=2)
+        d.line((54,765,666,765),fill=ink,width=1)
+        d.rectangle((36,321,684,749),fill=tint)
+        write(d,shot['headline'],'Georgia',78,104,ink)
+    else:
+        raise ValueError('Choose editorial, center or ledger')
+    if not photo:
+        pic = ImageOps.contain(pic,(w,h),method=Image.Resampling.LANCZOS)
+    mask=Image.new('L',pic.size)
+    ImageDraw.Draw(mask).rounded_rectangle((0,0,pic.width-1,pic.height-1),radius=radius,fill=255)
+    pos=((W-pic.width)//2,y-pic.height//2)
+    canvas.paste(pic,pos,mask)
+    end=write(d,shot['caption'],'Inter',39,842 if photo else 814,ink,center,leading=1.27)
+    if end>1054:
+        raise ValueError('Caption reaches source line')
+    source=urlsplit(doc['url']).hostname.removeprefix('www.')
+    write(d,'Site study  /  '+source,'Inter',24+2,1092,ink,center)
+    return canvas
 
 
 def media(path, shot, count, tmp):
@@ -63,7 +94,7 @@ def media(path, shot, count, tmp):
             if min(x, y) < 0 or min(w, h) <= 0 or x + w > picture.width or y + h > picture.height:
                 raise ValueError(f"Crop outside {path}")
             picture = picture.crop((x, y, x + w, y + h))
-        yield ImageOps.contain(picture, (616, 550), method=Image.Resampling.LANCZOS)
+        yield picture
 
 
 def render(doc, root, output, poster):
@@ -82,22 +113,19 @@ def render(doc, root, output, poster):
         elapsed = 0
         with Popen(cmd, stdin=PIPE) as encoder:
             for i, (shot, count) in enumerate(zip(doc["shots"], counts)):
-                base = frame_base(doc, shot, i)
                 part = work / str(i)
                 part.mkdir()
                 stream = media(root / shot["file"], shot, count, part)
                 for k in range(count):
                     pic = next(stream, None)
                     if pic is not None:
-                        composed = base.copy()
-                        mask = Image.new("L", pic.size)
-                        ImageDraw.Draw(mask).rounded_rectangle((0, 0, pic.width-1, pic.height-1), 22, fill=255)
-                        composed.paste(pic, ((W-pic.width)//2, 535-pic.height//2), mask)
-                    frame = composed.copy()
-                    d = ImageDraw.Draw(frame)
-                    d.rounded_rectangle((52, 822, 668, 830), 4, fill=doc["colors"][3])
-                    d.rounded_rectangle((52, 822, 52+max(8, int(616*(elapsed+1)/sum(counts))), 830),
-                                        4, fill=doc["colors"][2])
+                        composed = compose(doc, shot, pic, i)
+                    frame = composed
+                    if i and k < 8:
+                        t = (k+1)/8
+                        frame = Image.blend(last,composed,t*t*(3-2*t))
+                    if k == count-1:
+                        last = composed
                     if i == k == 0 and poster:
                         frame.save(poster, quality=93)
                     encoder.stdin.write(frame.tobytes())

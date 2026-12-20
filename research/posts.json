@@ -11,7 +11,7 @@
     "format": "video",
     "excerpt": "Meet TARA",
     "pattern": "A named receptionist introduces a restaurant call demo.",
-    "test": "Start with the diner’s question.",
+    "test": "Start with the call the host cannot answer.",
     "search": "elyra0"
   },
   {
@@ -26,7 +26,7 @@
     "format": "video",
     "excerpt": "No hold music. No missed calls.",
     "pattern": "The opening names the frustrations of a phone queue.",
-    "test": "Show the check the host still needs to make.",
+    "test": "Follow the call after a transfer.",
     "search": "elyra0"
   },
   {
@@ -41,7 +41,7 @@
     "format": "written hook",
     "excerpt": "we analyzed thousands of phone calls across 13 national restaurant brands",
     "pattern": "The author looks at what happens after the phone rings.",
-    "test": "Inspect one call and the floor plan.",
+    "test": "Check what the guest hears next.",
     "search": "elyra1"
   },
   {
@@ -56,7 +56,7 @@
     "format": "written hook",
     "excerpt": "If your restaurant misses 10 calls a day...",
     "pattern": "A hypothetical loss makes a missed call feel expensive.",
-    "test": "Use a seat count people can check. Avoid guessing lost sales.",
+    "test": "Show the handoff without guessing lost sales.",
     "search": "elyra1"
   },
   {
@@ -71,7 +71,7 @@
     "format": "written hook",
     "excerpt": "If you're an AI automation specialist trying to get your first client",
     "pattern": "The author names a buyer and a repetitive problem.",
-    "test": "Choose one customer question from an online shop.",
+    "test": "Choose an order question and a refund exception.",
     "search": "pango0"
   },
   {
@@ -86,7 +86,7 @@
     "format": "video",
     "excerpt": "Most ecommerce stores have a repetition problem.",
     "pattern": "A list of familiar support questions makes the workload visible.",
-    "test": "Keep one order. Change the tracking evidence.",
+    "test": "Compare tracking with a damaged parcel.",
     "search": "pango0"
   },
   {
@@ -101,7 +101,7 @@
     "format": "written hook",
     "excerpt": "Then it picked FAQ.",
     "pattern": "The model recognised the question but routed it to the wrong place.",
-    "test": "Ask what the shop can actually verify about a parcel.",
+    "test": "Ask what makes a ticket need a human.",
     "search": "order0"
   },
   {
@@ -116,7 +116,7 @@
     "format": "written hook",
     "excerpt": "Every WISMO call costs more",
     "pattern": "The author connects a routine call to hidden work.",
-    "test": "Give the customer a next step before another call.",
+    "test": "Show what context the support lead receives.",
     "search": "order0"
   },
   {
@@ -131,7 +131,7 @@
     "format": "written hook",
     "excerpt": "Nobody talks about what happens to a team when payments are late.",
     "pattern": "The author starts with the people waiting for payment.",
-    "test": "Start with a specific invoice on hold.",
+    "test": "Find a blocker before the invoice goes out.",
     "search": "rex0"
   },
   {
@@ -146,7 +146,7 @@
     "format": "written hook",
     "excerpt": "Almost nobody touches invoices and late payments",
     "pattern": "An overlooked administrative job becomes the launch story.",
-    "test": "Show what stops one invoice from moving.",
+    "test": "Check the payment terms side by side.",
     "search": "rex0"
   },
   {
@@ -161,7 +161,7 @@
     "format": "written hook",
     "excerpt": "I just built a 30 agent Claude AI Invoice Collection Team.",
     "pattern": "A large automation project leads into a list of jobs.",
-    "test": "Isolate one decision the reader can check.",
+    "test": "Isolate one mismatch the viewer can see.",
     "search": "rex1"
   },
   {
@@ -176,7 +176,7 @@
     "format": "written hook",
     "excerpt": "n8n Automation Template Now Available",
     "pattern": "A reusable template opens a walkthrough of the work.",
-    "test": "Offer two reply drafts with a clear rule for choosing.",
+    "test": "Give the reader a check to run before sending.",
     "search": "rex1"
   }
 ]

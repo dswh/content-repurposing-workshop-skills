@@ -17,6 +17,5 @@ __pycache__/
 .venv/
 .ruff_cache/
 **/preview.mp4
-!products/*/short.mp4
-!products/*/alternate.mp4
-!products/quotesplit/model/insert.mp4
+!examples/*/short.mp4
+!examples/*/alternate.mp4

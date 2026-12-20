@@ -1,0 +1,62 @@
+{
+  "brand": "Pango",
+  "source": "article.md",
+  "url": "https://pango.ai/products/customer-service",
+  "layout": "center",
+  "colors": [
+    "#FFFFFF",
+    "#09090B",
+    "#FCECE2",
+    "#E6EEFA"
+  ],
+  "shots": [
+    {
+      "file": "inbox.jpg",
+      "crop": [
+        49,
+        135,
+        370,
+        186
+      ],
+      "headline": "Where is\nmy order?",
+      "caption": "A shopper wants to know\nwhether to stay home.",
+      "seconds": 4
+    },
+    {
+      "file": "inbox.jpg",
+      "crop": [
+        49,
+        190,
+        370,
+        134
+      ],
+      "headline": "Start with\nthe last update.",
+      "caption": "Pango’s example shows a parcel\nalready out for delivery.",
+      "seconds": 4
+    },
+    {
+      "file": "inbox.jpg",
+      "crop": [
+        461,
+        142,
+        745,
+        267
+      ],
+      "headline": "One inbox.\nTwo decisions.",
+      "caption": "Tracking goes to the shopper.\nDamage goes to Maya.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        100,
+        56,
+        650,
+        159
+      ],
+      "headline": "Who takes over?",
+      "caption": "Check how Pango routes a refund\nabove the agent’s limit.",
+      "seconds": 4
+    }
+  ]
+}

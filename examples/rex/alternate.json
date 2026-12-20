@@ -1,0 +1,62 @@
+{
+  "brand": "Rex",
+  "source": "article.md",
+  "url": "https://www.rex.inc/order-po-readiness",
+  "layout": "ledger",
+  "colors": [
+    "#FAF9F6",
+    "#04242B",
+    "#F5F4F0",
+    "#04242B"
+  ],
+  "shots": [
+    {
+      "file": "feature.jpg",
+      "crop": [
+        83,
+        430,
+        352,
+        160
+      ],
+      "headline": "The purchase\norder is missing.",
+      "caption": "What does billing need before\nthe invoice can go out?",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        83,
+        116,
+        352,
+        155
+      ],
+      "headline": "Is the order\nstill valid?",
+      "caption": "Check whether it exists, is active\nand has enough balance.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        811,
+        413,
+        355,
+        175
+      ],
+      "headline": "Who owns\nthe next step?",
+      "caption": "Rex shows how the issue can\ngo to finance or sales.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        451,
+        428,
+        348,
+        162
+      ],
+      "headline": "Ask for the\nmissing number.",
+      "caption": "See the customer follow-up\non the Rex example page.",
+      "seconds": 4
+    }
+  ]
+}

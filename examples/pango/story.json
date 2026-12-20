@@ -1,0 +1,62 @@
+{
+  "brand": "Pango",
+  "source": "article.md",
+  "url": "https://pango.ai/products/customer-service",
+  "layout": "center",
+  "colors": [
+    "#FFFFFF",
+    "#09090B",
+    "#FCECE2",
+    "#E6EEFA"
+  ],
+  "shots": [
+    {
+      "file": "feature.jpg",
+      "crop": [
+        97,
+        59,
+        696,
+        150
+      ],
+      "headline": "Who approves\na £180 refund?",
+      "caption": "The parcel is damaged. In this\nexample, the agent can approve\nup to £150.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        105,
+        123,
+        525,
+        230
+      ],
+      "headline": "What can the\nagent do first?",
+      "caption": "Check the photos, file the claim\nand prepare the reply.",
+      "seconds": 4
+    },
+    {
+      "file": "approval.jpg",
+      "crop": [
+        100,
+        56,
+        685,
+        297
+      ],
+      "headline": "Maya makes\nthe decision.",
+      "caption": "The request is £30 over the limit.\nIt goes to the support lead.",
+      "seconds": 4
+    },
+    {
+      "file": "feature.jpg",
+      "crop": [
+        99,
+        351,
+        683,
+        177
+      ],
+      "headline": "What’s your\nrefund limit?",
+      "caption": "See the handoff in Pango’s\ncustomer service example.",
+      "seconds": 4
+    }
+  ]
+}

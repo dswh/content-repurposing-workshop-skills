@@ -1,0 +1,62 @@
+{
+  "brand": "Elyra",
+  "source": "article.md",
+  "url": "https://www.elyrasystems.com/platform/voice-agent",
+  "layout": "editorial",
+  "colors": [
+    "#FAF8F5",
+    "#09090B",
+    "#F3EFE8",
+    "#FFFFFF"
+  ],
+  "shots": [
+    {
+      "file": "room.jpg",
+      "crop": [
+        438,
+        259,
+        378,
+        282
+      ],
+      "headline": "Nobody picks up\nthe transfer.",
+      "caption": "What does the guest hear next?",
+      "seconds": 4
+    },
+    {
+      "file": "benefits.jpg",
+      "crop": [
+        13,
+        393,
+        336,
+        130
+      ],
+      "headline": "The call comes\nback.",
+      "caption": "Elyra says its voice agent\npicks up the conversation again.",
+      "seconds": 4
+    },
+    {
+      "file": "benefits.jpg",
+      "crop": [
+        13,
+        525,
+        336,
+        132
+      ],
+      "headline": "Still need\nthe host?",
+      "caption": "The agent requests a callback\nand sends the team the details.",
+      "seconds": 4
+    },
+    {
+      "file": "room.jpg",
+      "crop": [
+        840,
+        259,
+        376,
+        282
+      ],
+      "headline": "Try the hard\npart of the call.",
+      "caption": "Ask the team to show you\nwhat happens if nobody answers.",
+      "seconds": 4
+    }
+  ]
+}

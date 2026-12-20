@@ -1,0 +1,10 @@
+A diner asks for the host. The host is seating another family. Nobody answers the transfer.
+
+That’s the call I’d ask to hear in a restaurant software demo.
+
+Elyra describes returning the guest to the voice agent. If the request still needs staff, the agent can send the team the details and request a callback.
+
+I’d compare the guest’s original words with the note the host gets. What would the guest have to explain again?
+
+Read how Elyra handles a missed transfer
+https://www.elyrasystems.com/platform/voice-agent?utm_source=linkedin&utm_medium=social&utm_campaign=brand_study

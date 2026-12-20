@@ -1,0 +1,12 @@
+The invoice total looks right. Would you send it?
+
+In a Rex example, the agreement says Net 30. The invoice says Net 45.
+
+A difference tells the billing team where to look. Someone still needs to verify whether the customer and supplier approved a change.
+
+Take the next invoice that needs review. Put the two terms side by side. Name the person who can confirm the approved version.
+
+That gives the reviewer a specific question to resolve.
+
+See Rex’s order checks
+https://www.rex.inc/order-po-readiness?utm_source=linkedin&utm_medium=social&utm_campaign=brand_study

@@ -1,0 +1,8 @@
+Testing a restaurant phone agent? Let a transfer ring out.
+
+Elyra says the caller comes back to the agent. If the guest still needs a person, ask to see the callback note.
+
+Did the request survive?
+
+Read how Elyra handles a missed transfer
+https://www.elyrasystems.com/platform/voice-agent?utm_source=x&utm_medium=social&utm_campaign=brand_study

@@ -1,0 +1,9 @@
+The agreement says Net 30.
+The invoice says Net 45.
+
+Rex flags the mismatch. The next useful question is whether someone approved a change.
+
+Who on your team could confirm it before billing sends the invoice?
+
+See Rex’s order checks
+https://www.rex.inc/order-po-readiness?utm_source=x&utm_medium=social&utm_campaign=brand_study
