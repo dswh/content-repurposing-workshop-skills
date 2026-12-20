@@ -1,4 +1,4 @@
-# Which customer questions can we demonstrate?
+# How a strong opening earns the second sentence
 
 - Start with the words a customer uses. Check the company’s own description before choosing an example.
 - We reviewed 82 returned rows across seven SocialCrawl searches at a cost of 23 credits. Rows can overlap. We kept two relevant examples on each platform for each business.
@@ -8,11 +8,18 @@
 
 | Company and YC batch | Company description | What to test |
 | --- | --- | --- |
-| [Elyra, Spring 2026](https://www.ycombinator.com/companies/elyra) | [Restaurant enquiries and table allocation](https://www.elyrasystems.com/) | What happens if a transfer goes unanswered? |
-| [Pango, Summer 2026](https://www.ycombinator.com/companies/pango) | [Tracking and customer support](https://pango.ai/) | Which support questions can the agent finish on its own? |
-| [Rex, Summer 2026](https://www.ycombinator.com/companies/rex-inc) | [Purchase orders and invoice enquiries](https://www.rex.inc/) | What if the invoice and agreement show different terms? |
+| [Elyra, Spring 2026](https://www.ycombinator.com/companies/elyra) | [Restaurant enquiries and table allocation](https://www.elyrasystems.com/) | Keep the shift in a guest’s plans visible across the team. |
+| [Pango, Summer 2026](https://www.ycombinator.com/companies/pango) | [Tracking and customer support](https://pango.ai/) | Compare the original delivery promise with the latest estimate. |
+| [Rex, Summer 2026](https://www.ycombinator.com/companies/rex-inc) | [Purchase orders and invoice enquiries](https://www.rex.inc/) | Find out what happened after the invoice was sent. |
 
-## Which writing methods informed the skill?
+## How to read the words
+
+- Identify the intended reader in the opening. Underline the exact words that make a promise.
+- Read the second sentence. Does it change the meaning of the first, offer proof or name a consequence?
+- Compare the wording with real brand copy. Keep what fits. Rewrite both lines for the people the company serves.
+- Test the adapted opening on the intended audience. A popular post alone cannot tell you why people responded.
+
+## Writing references
 
 - For an article, [ECC article-writing](https://github.com/affaan-m/ECC/blob/main/skills/article-writing/SKILL.md) starts with a concrete example and checks the writer’s voice. Its repository had 325,283 stars when checked.
 - For email, [Anthropic content-creation](https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/content-creation/SKILL.md) separates subject, preview and action. Its repository had 38,474 stars.

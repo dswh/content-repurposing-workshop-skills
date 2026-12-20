@@ -25,3 +25,10 @@ Rank separately. Show two different openings. Explain one useful test.
 - A search returns candidates. It cannot establish a platform-wide ranking. For the shipping example we searched for “where is my order” and the support abbreviation “WISMO”. Remove unrelated results and duplicate links before ranking.
 - For a saved connector response, use `python3 tools/rank.py inputs/results.json`. Flag off-topic rows yourself before selecting examples.
 - Without an account, open the public posts you can access. Copy the URL, platform, one short excerpt and visible counts into a local copy of the sample file. Leave hidden counts null. Keep reference screenshots private.
+
+## Read the words on the screenshot
+
+- Check the visible opening against the saved excerpt. An excerpt may come from the middle of the post. Keep quotes brief. Include a source link and state what was measured.
+- Under each screenshot identify the reader, the words that catch attention, what the first sentence promises, and how the next line delivers. Explain why that might matter in this sector. Separate that interpretation from engagement counts.
+- Compare with specific words from the brand. Name what to borrow and what to drop. A strong format can have the wrong audience or an unsupported claim. Reject weak references openly.
+- Write an original first line and a second sentence for the intended channel. Mark its intended use or explain why it stays a draft. Link it to the final piece when used.

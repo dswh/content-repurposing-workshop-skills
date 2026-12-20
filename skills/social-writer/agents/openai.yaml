@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Writer"
+  short_description: "Explain strong openings and write useful social posts"
+  default_prompt: "Use $social-writer to study the reference language and turn the article into useful X and LinkedIn posts."

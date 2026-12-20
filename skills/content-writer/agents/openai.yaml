@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Writer"
+  short_description: "Teach a useful method in an article and a separate email"
+  default_prompt: "Use $content-writer to write an educational article and an independent exercise by email."

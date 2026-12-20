@@ -1,18 +1,34 @@
-# Study the brand
+# Build an educational campaign
 
-Use $brand-to-content with the official URL in outputs/MY-PRODUCT/product.md.
-If needed, read skills/brand-to-content/SKILL.md directly.
-Inspect the live site and its strongest example. Save the source links, approved captures, style evidence and brief in outputs/MY-PRODUCT/.
-Suggest three questions. Show which one has the clearest proof. Plan the writing, two video treatments and the posts.
-Preserve the source site. Use no paid tools and keep every output private.
+Work from outputs/MY-PRODUCT/product.md. Keep the source site unchanged. Store all new files inside outputs/MY-PRODUCT/. Keep drafts private. Use supplied research first. Make no paid calls.
 
-## Optional production prompt
+## Keep a record
 
-Use $brand-to-content with the reviewed brief in outputs/MY-PRODUCT/.
-Write article.md, newsletter.md, x.txt and linkedin.txt around the chosen question.
-Use the real feature destination with one consistent utm_campaign and separate utm_source values blog, newsletter, x and linkedin.
-Prepare story.json and alternate.json with real screenshots and brand-specific typography.
-Use tools/render.py to render short.mp4 and alternate.mp4 when the layout fits.
-Flag any shot or licensed font still missing. Never invent an interface to fill a gap.
-Run python3 tools/studio.py check outputs/MY-PRODUCT.
-Compare every claim and both edits to the original source. Return the review copy. Do not publish.
+After each skill, run the logger in the product folder. Use the example in tools/README.md. Include every output, even a partial answer or a failed attempt. Log revisions separately before making another change.
+
+## Understand the company
+
+Use $brand-to-content to write business.md and strategy.md.
+Explain what the company sells, how it earns money and who does the work. Link the sources. Mark unknowns.
+Study the original site’s colours, typography, visual style, language and examples.
+Choose a recurring problem that matters to this customer segment. Teach it through connected lessons. Use individual incidents as examples.
+For every saved social reference, examine what the opening words promise, what comes next, how it fits the brand and what you would rewrite. Save the comparison in hooks.md. If evidence is missing, record the gap.
+
+## Write for the audience
+
+Use $content-writer to write article.md and newsletter.md.
+Show why the work becomes difficult, where the process can improve and how the reader can test a change.
+Give the email a different purpose, such as a short team exercise.
+
+## Design the video
+
+Use $content-to-video to design theme.md and storyboard.md. Include the actual site reference, palette, type, motion and sound direction.
+Draw the key frames before rendering. Show how the process changes.
+Render a short.mp4 when permitted assets and tools are available. Inspect the output. Record any missing material.
+
+## Adapt the lesson for each platform
+
+Use $social-writer to turn the article into x.txt and linkedin.txt.
+Show which reference influenced the wording. Make each draft useful without clicking a link.
+Write review.md with a claim check, feedback exercise and proposed release sequence.
+Run python3 tools/studio.py check outputs/MY-PRODUCT from the project root and resolve missing work.

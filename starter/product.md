@@ -1,9 +1,10 @@
-# What does the buyer need to decide?
+# The company and its customers
 
-- Official landing page
-- Feature page or public guide, if known
-- Who asks the question and what changed
-- Example or recording that you may use
-- The actual next step and destination URL
-- Brand files you may reuse and claims that need approval
-- Where to save the private brief
+- Official website, product page and pricing information
+- What the company sells, who pays and who uses it
+- The work customers do repeatedly and what makes it difficult
+- A useful change you can explain from experience
+- The wording customers use, with examples if available
+- Brand assets, screenshots, recordings and permissions
+- Claims that need verification or approval
+- An action the reader can take independently

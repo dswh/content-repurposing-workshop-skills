@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content to Video"
+  short_description: "Design a brand theme and make short educational films"
+  default_prompt: "Use $content-to-video to build a visual treatment first and turn the article into short educational films."

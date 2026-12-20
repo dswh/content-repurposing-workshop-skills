@@ -1,8 +1,7 @@
-# Turn the brief into drafts
+# Turn a strategy into a useful series
 
-- Start with one verified customer question. Write the article around a concrete example and its limit. Give the reader something they can check or use. Let the newsletter solve a smaller part of that problem in the first few lines.
-- For X, put the decision in the opening, keep the proof short and give one action. Check the link and composer length. For LinkedIn, start with someone at work, show their choice and the consequence, then give a practical next step. Avoid invented personal stories or promises of virality.
-- Draft two vertical cuts from different points in the article. Map each sentence to the original screen, supplied clip or original explanatory text. Record crop coordinates, font substitutes, colours and source URLs. A close-up must keep the condition that makes the answer true.
-- If footage is missing, provide a capture list or a labelled explainer. Never present an explainer as a working product recording. For existing recorded material use [caption-based clipping](clips.md). For sound, editing and review see [production tools](tools.md).
-- Watch both cuts muted at phone size. Check the first and last frames, crop edges, captions, amounts, contrast and any speech against the source. Show where to find the original evidence. Use one verified destination. Confirm asset permissions before a real campaign.
-- Compare drafts with the brief and a source image. Ask one reviewer what they understood, where they saw the proof and which step they would take. Name any gap. Keep the files private unless the user requests sharing.
+- Define what a reader can explain or do after each piece. Let each format teach a different part of the same subject. Use small examples to make a larger pattern visible.
+- For an article, trace the cause across several stages of the work. Offer practical changes, limits and a way to check progress. For email, give the team something they can try together.
+- For social, annotate the actual language in each reference. Use the technique in an original opening and earn the promise in the body. Make the next step useful without a sales conversation.
+- For video, first create a visual treatment and draw representative frames. Then turn the explanation into a visual sequence. Use [caption-based clipping](clips.md) for recordings. See [production tools](tools.md) for editing and review.
+- Review every asset against the company facts, audience, educational objective and tone. Check that the piece remains useful without the product link. Keep trials, suggestions and results distinct.

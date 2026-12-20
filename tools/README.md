@@ -1,25 +1,17 @@
-# Produce and check the drafts
+# Keep each version and verify the work
 
-- Run `python3 tools/studio.py new first-launch` from the repository root for a private working folder. Fill in product.md, then use the generated prompt in Codex.
-- Open the actual page and inspect the evidence before rendering. The sample videos use original explanatory captions with cropped site references. The website itself stays unchanged.
-- [See the measurement function](../skills/brand-to-content/scripts/measure.js). In a browser that supports read-only evaluation, evaluate the expression as an invoked function, for example `(functionExpression)()`. Confirm the viewport and compare it to the image. Omit any sensitive or unrelated material.
-- Open [the production notes](../skills/brand-to-content/references/production.md), [clipping guide](../skills/brand-to-content/references/clips.md) and [audio and v2 options](../skills/brand-to-content/references/tools.md).
-
-## Render a saved example
-
-- Use Python 3.11 or newer and FFmpeg with libx264. The following commands use macOS or Linux. On Windows, use the interpreter in .venv/Scripts.
+- The writing workflow needs no account beyond your own Codex access. The helper commands use Python 3.11 or newer on macOS or Linux. The optional sample renderer uses Pillow and FFmpeg.
+- Run `python3 tools/studio.py new my-business` in the project root. Complete the product file and run the generated prompt. Keep customer information out of screenshots.
+- Run this after each skill from inside outputs/my-business. Substitute the actual instructions, checks and the paths of all files produced by that step. Pass the appropriate status for a revised, partial, blocked or failed attempt.
 
 ~~~sh
-python3 -m venv .venv
-. .venv/bin/activate
-python3 -m pip install -r requirements.txt
-ffmpeg -version
-python3 tools/render.py examples/pango/story.json --out outputs/review/short.mp4 --poster outputs/review/cover.jpg
-python3 tools/render.py examples/pango/alternate.json --out outputs/review/alternate.mp4
-python3 tools/studio.py check examples/pango
+python3 ../../tools/log.py --skill content-writer --step article \
+  --prompt "Teach retailers how to notice delays" \
+  --inputs "business.md and strategy.md" --tools "Codex" \
+  --check "Compared the article with the shipping evidence" article.md
 ~~~
 
-- Copy a [story](../examples/pango/story.json) into your project. Update url, colours, layout and shots. File paths are relative to the story. Crop values give the left edge, top edge, width and height in pixels.
-- The layouts are editable examples. Center uses Inter. Editorial uses Playfair Display and Inter. Ledger uses Georgia when available and otherwise Playfair Display, with Inter body text. Adapt the renderer and use your permitted fonts if the brand needs a different style.
-- For optional audio, add an audio object with any of the keys voice, music or tap. Values are local media paths. Watch and listen to the final mix. The sample cuts are silent.
-- Preserve the originals. Each video should have a specific opening, product evidence and one action. Test the links and check what the destination actually says. The file checker cannot verify claims or consent.
+- The logger copies the exact files and local skill definition, records their hashes and appends to logs/runs.jsonl. It records only the files named in the command. Log a short failure note when a step produces no draft.
+- Run `python3 tools/studio.py check outputs/my-business` at the project root. It checks the required files, saved versions and approximate X length. Confirm the claims, permissions, copy and playback yourself.
+- [Inspect the site](../skills/brand-to-content/references/brief.md), [review hook research](../skills/brand-to-content/references/research.md) and [plan production](../skills/brand-to-content/references/production.md).
+- Use `python3 tools/rank.py` for the saved research. The optional [older render exercise](../examples/elyra/story.json) demonstrates the JSON format used by tools/render.py. Choose your own visual theme before adapting the code.

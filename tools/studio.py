@@ -1,9 +1,10 @@
-"""Start a private draft folder or check the six finished outputs. No network calls."""
+"""Start a private draft folder or check an educational campaign. No network calls."""
 import argparse
 import json
 from pathlib import Path
 import re
 import shutil
+import hashlib
 from urllib.parse import parse_qs, urlsplit
 
 REPO = Path(__file__).resolve().parents[1]
@@ -22,7 +23,7 @@ def start(name):
     print(f"Complete outputs/{name}/product.md. Open the project in Codex and run outputs/{name}/prompt.md.")
 
 
-def check(folder):
+def check_capture_example(folder):
     errors = []
     destinations = set()
     for file, channel in [("article.md", "blog"), ("newsletter.md", "newsletter"),
@@ -66,6 +67,40 @@ def check(folder):
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"{folder.name} passed file and link checks. Review the claims, composer length, playback and destination yourself.")
+
+
+def check(folder):
+    if not (folder / "logs/runs.jsonl").is_file() and (folder / "story.json").is_file() and (folder / "alternate.json").is_file():
+        return check_capture_example(folder)
+    paths = ["business.md", "strategy.md", "hooks.md", "article.md", "newsletter.md",
+             "theme.md", "storyboard.md", "short.mp4", "x.txt", "linkedin.txt", "review.md"]
+    problems = []
+    logged = {}
+    history = folder / "logs/runs.jsonl"
+    if history.exists():
+        for line in history.read_text().splitlines():
+            row = json.loads(line)
+            for item in row["outputs"]:
+                saved = folder / item["snapshot"]
+                if not saved.is_file() or hashlib.sha256(saved.read_bytes()).hexdigest() != item["sha256"]:
+                    problems.append("Check saved file " + item["snapshot"])
+                logged[item["path"]] = item["sha256"]
+    for name in paths:
+        f = folder / name
+        if not f.is_file() or not f.stat().st_size:
+            problems.append("Missing " + name)
+            continue
+        if hashlib.sha256(f.read_bytes()).hexdigest() != logged.get(name):
+            problems.append("Log the current version of " + name)
+        if name == "x.txt" and len(re.sub(r"https?://\S+", "x" * 23, f.read_text().strip())) > 280:
+            problems.append("Check the X composer length")
+        if name == "short.mp4":
+            with f.open("rb") as movie:
+                if f.stat().st_size < 1000 or b"ftyp" not in movie.read(32):
+                    problems.append("Check the MP4 container")
+    if problems:
+        raise SystemExit("\n".join(problems))
+    print("Files and snapshots match. Confirm factual claims and watch the complete video.")
 
 
 if __name__ == "__main__":

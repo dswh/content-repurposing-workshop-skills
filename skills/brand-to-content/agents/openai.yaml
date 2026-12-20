@@ -1,4 +1,4 @@
 interface:
   display_name: "Brand to Content"
-  short_description: "Study an existing brand and plan content from its site"
-  default_prompt: "Use $brand-to-content to study this live landing page and turn its visual identity and customer questions into a content plan and two video ideas."
+  short_description: "Study the business, audience, voice and visual identity"
+  default_prompt: "Use $brand-to-content to study this company and plan an educational series for its ideal customers."
